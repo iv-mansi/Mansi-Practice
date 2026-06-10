@@ -57,6 +57,8 @@ func main() {
 	var h int
 	fmt.Println(h)
 
+	var MP int
+	fmt.Println(MP)
 }
 
 
